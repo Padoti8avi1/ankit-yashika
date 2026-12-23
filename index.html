@@ -2086,7 +2086,7 @@
   </svg>
 
   <!-- Marked audio source for optional wedding-song MP3 replacement -->
-  <audio id="wedding-audio" loop preload="auto"><source src="assets/wedding-music.mp3" type="audio/mpeg" /></audio>
+  <audio id="wedding-audio" loop preload="none"><source src="assets/wedding-music.mp3" type="audio/mpeg" /></audio>
 
   <!-- ===================================================
        01. TAP TO OPEN — EMBOSSED SAGE COVER + PINK CURTAINS
@@ -2141,7 +2141,7 @@
         <div class="medallion-half-wrap" aria-hidden="true">
           <div class="seal-outer-ring">
             <div class="seal-inner-disc">
-              <img src="assets/ay_seal.jpg" alt="" />
+              <img src="assets/ay_seal.jpg" alt="" / decoding="async">
             </div>
           </div>
         </div>
@@ -2178,7 +2178,7 @@
         <div class="medallion-half-wrap" aria-hidden="true">
           <div class="seal-outer-ring">
             <div class="seal-inner-disc">
-              <img src="assets/ay_seal.jpg" alt="" />
+              <img src="assets/ay_seal.jpg" alt="" / decoding="async">
             </div>
           </div>
         </div>
@@ -2199,7 +2199,7 @@
     <!-- 02. THE NAMES — INSIDE A BLUSH GARDEN COURTYARD -->
     <section id="section-names" class="hero-stage" aria-label="Ankit and Yashika Shubh Vivah">
       <img
-        class="hero-courtyard-bg"
+        class="hero-courtyard-bg" fetchpriority="high" decoding="async"
         src="assets/courtyard.jpg"
         alt="Symmetrical pastel blush palace garden courtyard with a tiered marble fountain, stone balustrades, topiary trees and pink rose urns"
       />
@@ -2406,7 +2406,7 @@
             <circle cx="60" cy="6" r="2.2" fill="#D97A2B" />
           </svg>
           <div class="ceremony-art-frame">
-            <img src="assets/mata_pujan.jpg" alt="Brass kalash with mango leaves and coconut, glowing diyas, and saffron marigolds" loading="lazy" />
+            <img src="assets/mata_pujan.jpg" alt="Brass kalash with mango leaves and coconut, glowing diyas, and saffron marigolds" loading="lazy" / decoding="async">
           </div>
           <h3 class="ceremony-title">Satyanarayan Katha</h3>
           <div class="motif-divider" aria-hidden="true">
@@ -2434,7 +2434,7 @@
             <circle cx="16" cy="26" r="1.5" fill="#5A7E61" /><circle cx="28" cy="14" r="1.5" fill="#5A7E61" />
           </svg>
           <div class="ceremony-art-frame">
-            <img src="assets/mehendi.jpg" alt="Painted brass mehendi tray with green glass bangles, henna cone, and jasmine buds" loading="lazy" />
+            <img src="assets/mehendi.jpg" alt="Painted brass mehendi tray with green glass bangles, henna cone, and jasmine buds" loading="lazy" / decoding="async">
           </div>
           <h3 class="ceremony-title">Mehendi</h3>
           <div class="motif-divider" aria-hidden="true">
@@ -2499,7 +2499,7 @@
             <circle cx="60" cy="6" r="2.2" fill="#6FA8B3" />
           </svg>
           <div class="ceremony-art-frame">
-            <img src="assets/pool_party.jpg" alt="Pastel resort poolside with blush parasols, floating rose petals, marigolds, and chilled citrus drinks" loading="lazy" />
+            <img src="assets/pool_party.jpg" alt="Pastel resort poolside with blush parasols, floating rose petals, marigolds, and chilled citrus drinks" loading="lazy" / decoding="async">
           </div>
           <h3 class="ceremony-title">Pool Party</h3>
           <div class="motif-divider" aria-hidden="true">
@@ -2519,7 +2519,7 @@
             <circle cx="60" cy="6" r="2.2" fill="#6E3454" />
           </svg>
           <div class="ceremony-art-frame">
-            <img src="assets/sangeet.jpg" alt="Ornate decorated dhol beneath a pink-and-gold canopy with hanging fairy lights and rose-plum silk drapes" loading="lazy" />
+            <img src="assets/sangeet.jpg" alt="Ornate decorated dhol beneath a pink-and-gold canopy with hanging fairy lights and rose-plum silk drapes" loading="lazy" / decoding="async">
           </div>
           <h3 class="ceremony-title">Sagan &amp; Sangeet</h3>
           <div class="motif-divider" aria-hidden="true">
@@ -2540,7 +2540,7 @@
             <circle cx="60" cy="6" r="2.2" fill="#E0AC1E" />
           </svg>
           <div class="ceremony-art-frame">
-            <img src="assets/haldi.jpg" alt="Golden bowl of haldi on a carved wooden chowki with folded yellow cloth and loose marigold petals" loading="lazy" />
+            <img src="assets/haldi.jpg" alt="Golden bowl of haldi on a carved wooden chowki with folded yellow cloth and loose marigold petals" loading="lazy" / decoding="async">
           </div>
           <h3 class="ceremony-title">Haldi</h3>
           <div class="motif-divider" aria-hidden="true">
@@ -2560,7 +2560,7 @@
             <circle cx="60" cy="6" r="2.4" fill="#DFC397" />
           </svg>
           <div class="ceremony-art-frame">
-            <img src="assets/reception.jpg" alt="Crystal chandelier above a mirrored scalloped arch adorned with white flowers and champagne-gold detailing" loading="lazy" />
+            <img src="assets/reception.jpg" alt="Crystal chandelier above a mirrored scalloped arch adorned with white flowers and champagne-gold detailing" loading="lazy" / decoding="async">
           </div>
           <h3 class="ceremony-title">Baraat &amp; Reception</h3>
           <div class="motif-divider" aria-hidden="true">
@@ -2702,7 +2702,7 @@
 
             <div class="parchment-inner" id="parchment-inner">
               <div class="venue-scene-frame">
-                <img src="assets/bliss_venue.jpg" alt="Pastel architectural courtyard of the wedding resort venue at dusk" loading="lazy" />
+                <img src="assets/bliss_venue.jpg" alt="Pastel architectural courtyard of the wedding resort venue at dusk" loading="lazy" / decoding="async">
               </div>
 
               <h3 class="venue-name">The Bliss International</h3>
@@ -2772,13 +2772,13 @@
             <div class="ornate-gold-inner">
               <div class="gallery-viewport">
                 <figure class="gallery-slide crop-courtyard is-active" data-caption="Where it all began">
-                  <img src="assets/courtyard.jpg" alt="Pastel garden courtyard with marble fountain and pink rose urns" />
+                  <img src="assets/courtyard.jpg" loading="lazy" decoding="async" alt="Pastel garden courtyard with marble fountain and pink rose urns" />
                 </figure>
                 <figure class="gallery-slide" data-caption="Every day a little closer">
-                  <img src="assets/sangeet.jpg" alt="Blush and gold draped canopy illuminated with warm fairy lights" />
+                  <img src="assets/sangeet.jpg" loading="lazy" decoding="async" alt="Blush and gold draped canopy illuminated with warm fairy lights" />
                 </figure>
                 <figure class="gallery-slide" data-caption="Yes, to forever">
-                  <img src="assets/pheras_story.jpg" alt="Stylized 3D illustration of an Indian wedding couple taking pheras around the sacred fire under a pastel floral mandap" />
+                  <img src="assets/pheras_story.jpg" loading="lazy" decoding="async" alt="Stylized 3D illustration of an Indian wedding couple taking pheras around the sacred fire under a pastel floral mandap" />
                 </figure>
               </div>
             </div>
@@ -2793,13 +2793,13 @@
 
         <div class="gallery-thumbs" role="tablist" aria-label="Select a story chapter">
           <button class="thumb-btn is-active" type="button" data-index="0" role="tab" aria-selected="true" aria-label="Where it all began">
-            <img src="assets/thumb_courtyard.jpg" alt="" style="object-position: center 78%;" />
+            <img src="assets/thumb_courtyard.jpg" alt="" style="object-position: center 78%;" / decoding="async">
           </button>
           <button class="thumb-btn" type="button" data-index="1" role="tab" aria-selected="false" aria-label="Every day a little closer">
-            <img src="assets/thumb_sangeet.jpg" alt="" />
+            <img src="assets/thumb_sangeet.jpg" alt="" / decoding="async">
           </button>
           <button class="thumb-btn" type="button" data-index="2" role="tab" aria-selected="false" aria-label="Yes, to forever">
-            <img src="assets/thumb_pheras_story.jpg" alt="" />
+            <img src="assets/thumb_pheras_story.jpg" alt="" / decoding="async">
           </button>
         </div>
       </div>
@@ -2812,7 +2812,7 @@
         src="assets/courtyard.jpg"
         alt="Garden path leading toward the tiered marble fountain framed by flowering rose urns and cypress greenery"
         loading="lazy"
-      />
+      / decoding="async">
       <div class="closing-sky-fade" aria-hidden="true"></div>
 
       <div class="closing-content reveal-on-scroll">
